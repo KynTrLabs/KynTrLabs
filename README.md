@@ -22,7 +22,6 @@
 | :--- | :--- | :--- | :--- |
 | **[VeloDM](https://github.com/KynTrLabs/velodm)** | High-performance multi-segment download manager for Windows (open-source IDM alternative) with built-in `yt-dlp` media downloader, queue scheduler & Chrome/Firefox extensions. | `Rust` `Tauri v2` `React 19` `TypeScript` `SQLite` | EN / TR |
 | **[Antigravity Panel](https://github.com/KynTrLabs/antigravity-panel)** | Lightweight, zero-dependency Windows system tray manager for Google Antigravity — DPAPI encrypted multi-account switching & live 5h/weekly quota tracking on `127.0.0.1`. | `Python 3.11` `Win32 API` `DPAPI` `Zero-Deps` | EN / TR |
-| **[Arac Serisi](https://github.com/KynTrLabs/arac-serisi)** | A collection of 7 ad-free, free, privacy-focused Android utility apps built for clean everyday use. | `Android` `Mobile` `Privacy-First` | TR |
 
 ---
 

@@ -22,7 +22,6 @@
 | :--- | :--- | :--- | :--- |
 | **[VeloDM](https://github.com/KynTrLabs/velodm)** | Windows için yüksek performanslı çok segmentli indirme yöneticisi (açık kaynak IDM alternatifi) — dahili `yt-dlp` medya indirici, zamanlayıcı ve Chrome/Firefox eklentileri. | `Rust` `Tauri v2` `React 19` `TypeScript` `SQLite` | EN / TR |
 | **[Antigravity Panel](https://github.com/KynTrLabs/antigravity-panel)** | Google Antigravity için sıfır harici bağımlılıklı Windows sistem tepsisi yöneticisi — DPAPI şifreli çoklu hesap geçişi ve `127.0.0.1` üzerinde canlı 5 saatlik/haftalık kota takibi. | `Python 3.11` `Win32 API` `DPAPI` `Sıfır Bağımlılık` | EN / TR |
-| **[Araç Serisi](https://github.com/KynTrLabs/arac-serisi)** | Günlük kullanım için reklamsız, ücretsiz ve gizlilik odaklı 7 Android araç uygulaması. | `Android` `Mobil` `Gizlilik Odaklı` | TR |
 
 ---
 
